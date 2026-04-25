@@ -36,7 +36,6 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: const Color(0xFF1C1C2E),
-
       appBar: AppBar(
         backgroundColor: const Color(0xFF1C1C2E),
         elevation: 0,
